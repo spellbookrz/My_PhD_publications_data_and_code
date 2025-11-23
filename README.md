@@ -10,7 +10,7 @@ The details of the code and data are as follows:
 
 - 2. 2025 IJFatigue: Microstructure-sensitive crystal plasticity and fatigue indicator modeling for LZ50 steel
 
-![2025 IJFatigue PINN Framework](2025_IJFatigue_PINN_for_fatigue_life.jpg)
+![2025 IJFatigue PINN Framework](2025_IJF_CP_for_fatigue.jpg)
  
 
 @Author: Shuwei Zhou (shuwei.zhou@ibf.rwth-aachen.de) or (shuwei.zhou@rwth-aachen.de). My WeChat is: spellbook1105

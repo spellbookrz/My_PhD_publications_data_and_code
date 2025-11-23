@@ -1,0 +1,1 @@
+The generation of the defect-free RVE is based on an open-source software from our lab: DRAGen (https://github.com/ibf-RWTH/DRAGen.git).
